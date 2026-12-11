@@ -22,8 +22,7 @@ TACTICAL_VERSION=1.6.1
 # renovate: datasource=docker packageName=docker.io/library/postgres
 POSTGRES_VERSION=18.7-alpine3.24
 # renovate: datasource=docker packageName=docker.io/library/redis
-REDIS_VERSION=8.10.3-alpine3.23
-
+REDIS_VERSION=8.12.2-alpine3.23
 # Create a new empty container image
 container=$(buildah from scratch)
 
